@@ -22,3 +22,9 @@ foreach($item in $list){
     }
 }
 $projFile.Save($projFilePath);
+
+
+
+----
+Get-ChildItem 'D:\release' | foreach {(Select-String -Pattern ': error ' -path $_) ; (Select-String -Pattern 'Build error ' -path $_)} 
+---
